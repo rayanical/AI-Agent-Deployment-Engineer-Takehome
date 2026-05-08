@@ -1,0 +1,11 @@
+flowchart TD
+  U[User Request] --> P[Request Parser]
+  P --> SP[Story Planner Prompt]
+  SP --> S[Storyteller Prompt]
+  S --> D[Draft Story]
+  D --> J[LLM Judge Prompt]
+  J -->|Score >= Threshold| O[Output Story]
+  J -->|Score &lt; Threshold| R[Reviser Prompt]
+  R --> J
+  O --> F[User Feedback]
+  F --> R
