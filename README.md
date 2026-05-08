@@ -43,7 +43,7 @@ flowchart TD
   J -->|Score >= Threshold| O[Output Story]
   J -->|Score &lt; Threshold| R[Reviser Prompt]
   R --> J
-  O --> F[User Feedback (next iteration)]
+  O --> F["User Feedback (next iteration)"]
 ```
 
 Diagram file: `diagrams/system_flow.svg`
